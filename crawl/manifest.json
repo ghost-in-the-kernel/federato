@@ -1,0 +1,50 @@
+{
+  "tool": "suite-builder",
+  "version": "1.39.0",
+  "generator": {
+    "deterministic": true,
+    "models": "none"
+  },
+  "build": {
+    "commit": "fe83819d720676e5eac20d7ce5b746d777363f02",
+    "branch": "main"
+  },
+  "framework": "playwright",
+  "generatedAt": "2026-12-18T03:07:39.606Z",
+  "command": "suite-builder build https://www.federato.ai/",
+  "templates": "crawl/www.federato.ai.templates.json",
+  "crawl": "crawl/www.federato.ai.crawl.json",
+  "crawlFileSaved": "2026-12-18T03:07:36.809Z",
+  "pages": {
+    "ship": "all",
+    "crawl": "fe0139d8a4ed83fe",
+    "signedIn": false,
+    "roles": []
+  },
+  "accounts": [
+    {
+      "role": "user",
+      "file": "secrets/user.login",
+      "environment": [
+        "SUITE_USER_USERNAME",
+        "SUITE_USER_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/user.login"
+    },
+    {
+      "role": "admin",
+      "file": "secrets/admin.login",
+      "environment": [
+        "SUITE_ADMIN_USERNAME",
+        "SUITE_ADMIN_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/admin.login"
+    }
+  ],
+  "classes": [
+    "audit"
+  ],
+  "flags": {},
+  "flagsBy": "1.39.0",
+  "flagsVersion": 1
+}

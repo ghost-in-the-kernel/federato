@@ -1,0 +1,2563 @@
+{
+  "tool": "suite-builder",
+  "kind": "templates",
+  "version": 2,
+  "startUrl": "https://www.federato.ai/",
+  "origin": "https://www.federato.ai",
+  "pagesRead": 74,
+  "menu": [
+    {
+      "to": "https://www.federato.ai/why-federato",
+      "href": "/why-federato",
+      "text": "Why Federato",
+      "hidden": true,
+      "seenOn": "https://www.federato.ai/",
+      "template": "item"
+    },
+    {
+      "to": "https://www.federato.ai/icp/carrier",
+      "href": "/icp/carrier",
+      "text": "Carriers",
+      "hidden": true,
+      "seenOn": "https://www.federato.ai/",
+      "template": "icp"
+    },
+    {
+      "to": "https://www.federato.ai/icp/mga",
+      "href": "/icp/mga",
+      "text": "MGAs",
+      "hidden": true,
+      "seenOn": "https://www.federato.ai/",
+      "template": "icp"
+    },
+    {
+      "to": "https://www.federato.ai/icp/mgaa",
+      "href": "/icp/mgaa",
+      "text": "MGAAs",
+      "hidden": true,
+      "seenOn": "https://www.federato.ai/",
+      "template": "icp"
+    },
+    {
+      "to": "https://www.federato.ai/london-market",
+      "href": "/london-market",
+      "text": "London Market",
+      "hidden": true,
+      "seenOn": "https://www.federato.ai/",
+      "template": "london-market"
+    },
+    {
+      "to": "https://www.federato.ai/platform-overview",
+      "href": "/platform-overview",
+      "text": "Platform",
+      "hidden": true,
+      "seenOn": "https://www.federato.ai/",
+      "template": "item"
+    },
+    {
+      "to": "https://www.federato.ai/platform/policy-administration",
+      "href": "/platform/policy-administration",
+      "text": "Policy Administration",
+      "hidden": true,
+      "seenOn": "https://www.federato.ai/",
+      "template": "platform"
+    },
+    {
+      "to": "https://www.federato.ai/platform/billing-payments",
+      "href": "/platform/billing-payments",
+      "text": "Billing & Payments",
+      "hidden": true,
+      "seenOn": "https://www.federato.ai/",
+      "template": "platform"
+    },
+    {
+      "to": "https://www.federato.ai/platform/claims",
+      "href": "/platform/claims",
+      "text": "Claims",
+      "hidden": true,
+      "seenOn": "https://www.federato.ai/",
+      "template": "platform"
+    },
+    {
+      "to": "https://www.federato.ai/platform/product-studio",
+      "href": "/platform/product-studio",
+      "text": "Product Studio",
+      "hidden": true,
+      "seenOn": "https://www.federato.ai/",
+      "template": "platform"
+    },
+    {
+      "to": "https://www.federato.ai/platform/control-tower",
+      "href": "/platform/control-tower",
+      "text": "Control Tower",
+      "hidden": true,
+      "seenOn": "https://www.federato.ai/",
+      "template": "platform"
+    },
+    {
+      "to": "https://www.federato.ai/platform/partner-portals",
+      "href": "/platform/partner-portals",
+      "text": "Partner Portals",
+      "hidden": true,
+      "seenOn": "https://www.federato.ai/",
+      "template": "platform"
+    },
+    {
+      "to": "https://www.federato.ai/resources/case-studies",
+      "href": "/resources/case-studies",
+      "text": "Case studies",
+      "hidden": true,
+      "seenOn": "https://www.federato.ai/",
+      "template": "resource"
+    },
+    {
+      "to": "https://www.federato.ai/events",
+      "href": "/events",
+      "text": "Events",
+      "hidden": true,
+      "seenOn": "https://www.federato.ai/",
+      "template": "events"
+    },
+    {
+      "to": "https://www.federato.ai/blog",
+      "href": "/blog",
+      "text": "Resources",
+      "hidden": true,
+      "seenOn": "https://www.federato.ai/",
+      "template": "blog"
+    },
+    {
+      "to": "https://www.federato.ai/resources/media",
+      "href": "/resources/media",
+      "text": "Media",
+      "hidden": true,
+      "seenOn": "https://www.federato.ai/",
+      "template": "resource"
+    },
+    {
+      "to": "https://www.federato.ai/library",
+      "href": "/library",
+      "text": "Library",
+      "hidden": true,
+      "seenOn": "https://www.federato.ai/",
+      "template": "library-list"
+    },
+    {
+      "to": "https://www.federato.ai/resources/guides",
+      "href": "/resources/guides",
+      "text": "Guides",
+      "hidden": true,
+      "seenOn": "https://www.federato.ai/",
+      "template": "resource"
+    },
+    {
+      "to": "https://www.federato.ai/about",
+      "href": "/about",
+      "text": "About",
+      "hidden": true,
+      "seenOn": "https://www.federato.ai/",
+      "template": "about"
+    },
+    {
+      "to": "https://www.federato.ai/contact",
+      "href": "/contact",
+      "text": "Contact us",
+      "hidden": true,
+      "seenOn": "https://www.federato.ai/",
+      "template": "item2"
+    },
+    {
+      "to": "https://www.federato.ai/demo",
+      "href": "/demo",
+      "text": "Talk to sales",
+      "hidden": true,
+      "region": "header",
+      "seenOn": "https://www.federato.ai/",
+      "template": "item2"
+    },
+    {
+      "to": "https://www.federato.ai/articles/goldman-sachs-100m-series-d",
+      "href": "https://www.federato.ai/articles/goldman-sachs-100m-series-d",
+      "text": "Federato raises $100M Series D",
+      "hidden": true,
+      "seenOn": "https://www.federato.ai/",
+      "template": "article"
+    },
+    {
+      "to": "https://www.federato.ai/research",
+      "href": "/research",
+      "text": "Research",
+      "hidden": true,
+      "seenOn": "https://www.federato.ai/",
+      "template": "research"
+    },
+    {
+      "to": "https://www.federato.ai/terms-of-use",
+      "href": "/terms-of-use",
+      "text": "Terms of use",
+      "region": "footer",
+      "seenOn": "https://www.federato.ai/",
+      "template": "terms-of-use"
+    },
+    {
+      "to": "https://www.federato.ai/privacy-policy",
+      "href": "/privacy-policy",
+      "text": "Privacy",
+      "region": "footer",
+      "seenOn": "https://www.federato.ai/",
+      "template": "privacy-policy"
+    },
+    {
+      "to": "https://www.federato.ai/",
+      "href": "/",
+      "text": "Federato",
+      "region": "header",
+      "seenOn": "https://www.federato.ai/privacy-policy",
+      "template": "home"
+    }
+  ],
+  "templates": [
+    {
+      "id": "home",
+      "name": "HomePage",
+      "urlPatterns": [
+        "/"
+      ],
+      "pages": [
+        "https://www.federato.ai/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "AI-native insurance core platform | Federato",
+      "sharedHeadings": [
+        "Better decisioning built in, not bolted on",
+        "Drive better business outcomes across the full policy lifecycle"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Play video"
+          ],
+          "region": "main",
+          "xpath": "(//button[normalize-space()='Play video'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/"
+        }
+      ],
+      "why": {
+        "rule": "start-page",
+        "says": "the start page: always a page type of its own, since every test starts there"
+      }
+    },
+    {
+      "id": "privacy-policy",
+      "name": "PrivacyPolicyPage",
+      "urlPatterns": [
+        "/privacy-policy"
+      ],
+      "pages": [
+        "https://www.federato.ai/privacy-policy"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Privacy Policy | Federato",
+      "sharedHeadings": [
+        "Information We Collect and Receive",
+        "How We Collect Personal Information",
+        "Information you give us",
+        "Event Recordings",
+        "Information from Social Networking Sites",
+        "Information automatically collected",
+        "Changes to your personal information",
+        "To provide the Services you request",
+        "In connection with marketing communications",
+        "Cookies and Similar Technologies",
+        "What are cookies and similar technologies?",
+        "For online advertising",
+        "With your consent",
+        "For compliance, fraud prevention and safety",
+        "To create aggregated or de-identified information",
+        "Miscellaneous processing",
+        "Data sale",
+        "How We Share Your Information",
+        "Your Rights and Choices",
+        "Security",
+        "Other Sites and Services",
+        "User Generated Content",
+        "Changes to this Privacy Policy",
+        "Retention",
+        "Children’s Privacy",
+        "Information for California Residents",
+        "Your California privacy rights",
+        "Exercising your California privacy rights",
+        "Personal information that we collect, use and share",
+        "For Users in the EEA: International Data Transfers",
+        "Legal bases for processing",
+        "Use for new purposes",
+        "Your Rights",
+        "Cross-Border Data Transfer",
+        "Contact Us",
+        "\u200d",
+        "Ready to get started?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /terms-of-use, shares 94% of its layout and 2% of its headings)"
+      }
+    },
+    {
+      "id": "library-list",
+      "name": "LibraryListPage",
+      "urlPatterns": [
+        "/library"
+      ],
+      "pages": [
+        "https://www.federato.ai/library"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Insurance Library | Federato",
+      "sharedHeadings": [
+        "Ready to get started?",
+        "Business Email*",
+        "First Name*",
+        "Last Name*",
+        "Company name*"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "library",
+          "count": 3,
+          "example": {
+            "from": "https://www.federato.ai/library",
+            "to": "https://www.federato.ai/library/category/risk-classification-exposure-analysis",
+            "href": "/library/category/risk-classification-exposure-analysis",
+            "text": "See all articles"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /library/subcategory/workers-compensation-compliance, shares 85% of its layout and 100% of its headings)"
+      }
+    },
+    {
+      "id": "item",
+      "name": "ItemPage",
+      "urlPatterns": [
+        "/*"
+      ],
+      "pages": [
+        "https://www.federato.ai/why-federato",
+        "https://www.federato.ai/platform-overview"
+      ],
+      "repeated": true,
+      "knownUrls": 2,
+      "titlePattern": "{name}",
+      "sharedHeadings": [
+        "Drive better business outcomes across the full policy lifecycle",
+        "Frequently asked questions",
+        "Business Email*",
+        "Company name*"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "security-standards",
+          "count": 1,
+          "example": {
+            "from": "https://www.federato.ai/platform-overview",
+            "to": "https://www.federato.ai/security-standards",
+            "href": "/security-standards",
+            "text": "Learn more"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Talk to sales"
+          ],
+          "region": "header",
+          "xpath": "(//button[normalize-space()='Talk to sales'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/why-federato"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Learn more"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Learn more']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/why-federato"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Talk to sales"
+          ],
+          "region": "main",
+          "xpath": "//div[div[normalize-space()='Transformation that pays for itself']]//button[normalize-space()='Talk to sales']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/why-federato"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Play video"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Play video']",
+          "stability": "OK",
+          "pages": 2,
+          "seenOn": "https://www.federato.ai/why-federato"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Talk to sales"
+          ],
+          "region": "main",
+          "xpath": "(//button[normalize-space()='Talk to sales'])[4]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/why-federato"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Business Email*",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//div[@id='hs-newsletter-form']//input[@name='email']",
+          "stability": "OK",
+          "scrolled": true,
+          "pages": 2,
+          "seenOn": "https://www.federato.ai/why-federato"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "First Name*",
+            "firstname"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@id=//label[normalize-space()='First Name*']/@for]",
+          "stability": "Strong",
+          "scrolled": true,
+          "pages": 2,
+          "seenOn": "https://www.federato.ai/why-federato"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Last Name*",
+            "lastname"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@id=//label[normalize-space()='Last Name*']/@for]",
+          "stability": "Strong",
+          "scrolled": true,
+          "pages": 2,
+          "seenOn": "https://www.federato.ai/why-federato"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Company name*",
+            "company"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//div[@id='hs-newsletter-form']//input[@name='company']",
+          "stability": "OK",
+          "scrolled": true,
+          "pages": 2,
+          "seenOn": "https://www.federato.ai/why-federato"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Talk to sales"
+          ],
+          "region": "main",
+          "xpath": "(//button[normalize-space()='Talk to sales'])[3]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/platform-overview"
+        }
+      ],
+      "why": {
+        "rule": "family-by-evidence",
+        "says": "its 2 pages read look alike (layout 56% the same, headings 50%), and every title names its page the same way (\"{name}\"); joined by: the headings agree, with some layout shared (1 comparison)",
+        "joinedBy": [
+          {
+            "rule": "headings-agree",
+            "pairs": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "london-market",
+      "name": "LondonMarketPage",
+      "urlPatterns": [
+        "/london-market"
+      ],
+      "pages": [
+        "https://www.federato.ai/london-market"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "The AI-native core for the London Market | Federato",
+      "sharedHeadings": [
+        "The AI-native core for the London Market",
+        "The London Insurance Market's Execution Gap: AI Ambition and Core Technology",
+        "Finally, see the full risk picture and use AI to drive better decisions",
+        "Get the growth you need. Keep the Market ecosystem you rely on.",
+        "Move faster on the risks you want",
+        "Never drift off strategy",
+        "Make every decision improve the next",
+        "Turn insight into action",
+        "See what’s possible when AI is built in, not bolted on",
+        "Frequently asked questions"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Talk to sales"
+          ],
+          "region": "header",
+          "xpath": "(//button[normalize-space()='Talk to sales'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/london-market"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /platform/claims, shares 59% of its layout and 13% of its headings)"
+      }
+    },
+    {
+      "id": "events",
+      "name": "EventsPage",
+      "urlPatterns": [
+        "/events"
+      ],
+      "pages": [
+        "https://www.federato.ai/events"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Upcoming Events | Federato",
+      "sharedHeadings": [
+        "Ready to get started?"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "webinar",
+          "count": 2,
+          "example": {
+            "from": "https://www.federato.ai/events",
+            "to": "https://www.federato.ai/webinars/frankensteins-monster",
+            "href": "/webinars/frankensteins-monster",
+            "text": "",
+            "newTab": true
+          }
+        },
+        {
+          "template": "dwic",
+          "count": 1,
+          "example": {
+            "from": "https://www.federato.ai/events",
+            "to": "https://www.federato.ai/dwic",
+            "href": "/dwic",
+            "text": "",
+            "newTab": true
+          }
+        },
+        {
+          "template": "connected-claims-usa",
+          "count": 1,
+          "example": {
+            "from": "https://www.federato.ai/events",
+            "to": "https://www.federato.ai/connected-claims-usa-2026",
+            "href": "/connected-claims-usa-2026",
+            "text": "",
+            "newTab": true
+          }
+        },
+        {
+          "template": "london-markets-conference",
+          "count": 1,
+          "example": {
+            "from": "https://www.federato.ai/events",
+            "to": "https://www.federato.ai/london-markets-conference",
+            "href": "/london-markets-conference",
+            "text": "",
+            "newTab": true
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /resources/case-studies, shares 88% of its layout and 100% of its headings)"
+      }
+    },
+    {
+      "id": "blog",
+      "name": "BlogPage",
+      "urlPatterns": [
+        "/blog"
+      ],
+      "pages": [
+        "https://www.federato.ai/blog"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Federato Blog | AI insurance insights and strategy",
+      "sharedHeadings": [
+        "Insurance",
+        "Media",
+        "Company News",
+        "Case Study",
+        "Ready to get started?"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "article",
+          "count": 6,
+          "example": {
+            "from": "https://www.federato.ai/blog",
+            "to": "https://www.federato.ai/articles/why-most-insurers-are-spending-more-on-ai-but-not-getting-more-value",
+            "href": "/articles/why-most-insurers-are-spending-more-on-ai-but-not-getting-more-value",
+            "text": ""
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "text field",
+          "words": [
+            "Search articles...",
+            "Search-articles"
+          ],
+          "region": "main",
+          "form": "Email Form 2",
+          "required": true,
+          "xpath": "//input[@id='Search-articles']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/blog"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /resources/media, shares 86% of its layout and 20% of its headings)"
+      }
+    },
+    {
+      "id": "about",
+      "name": "AboutPage",
+      "urlPatterns": [
+        "/about"
+      ],
+      "pages": [
+        "https://www.federato.ai/about"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "About Federato: The AI-native platform that changes the way insurance work gets done",
+      "sharedHeadings": [
+        "We change the way insurance work gets done",
+        "Our story",
+        "Who we are",
+        "Businesses don’t have problems, people do",
+        "Being human means recognizing the humanity in ourselves & others",
+        "Starting from first principles gives us the courage to think differently",
+        "In learning and the power of yet",
+        "In the importance of getting sh!t done",
+        "Meet our leadership team",
+        "Funded to transform the industry",
+        "Join the team",
+        "Company awards",
+        "Federato in the news"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "article",
+          "count": 1,
+          "example": {
+            "from": "https://www.federato.ai/about",
+            "to": "https://www.federato.ai/articles/federato-named-to-the-insurtech100-for-the-fourth-time",
+            "href": "/articles/federato-named-to-the-insurtech100-for-the-fourth-time",
+            "text": ""
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /resources/case-studies, shares 52% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "item2",
+      "name": "Item2Page",
+      "urlPatterns": [
+        "/*"
+      ],
+      "pages": [
+        "https://www.federato.ai/contact",
+        "https://www.federato.ai/demo"
+      ],
+      "repeated": true,
+      "knownUrls": 2,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "First name*",
+        "Last name*",
+        "Company name*"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "text field",
+          "words": [
+            "First name*",
+            "firstname"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@name='firstname']",
+          "stability": "Strong",
+          "pages": 2,
+          "seenOn": "https://www.federato.ai/contact"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Last name*",
+            "lastname"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@name='lastname']",
+          "stability": "Strong",
+          "pages": 2,
+          "seenOn": "https://www.federato.ai/contact"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email*",
+            "email"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 2,
+          "seenOn": "https://www.federato.ai/contact"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Company name*",
+            "company"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@name='company']",
+          "stability": "Strong",
+          "pages": 2,
+          "seenOn": "https://www.federato.ai/contact"
+        },
+        {
+          "kind": "dropdown",
+          "words": [
+            "Inquiry type*",
+            "inquiry_type"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "options": [
+            "General",
+            "Partnerships",
+            "Media, Press & Analysts",
+            "Vendors"
+          ],
+          "noValidate": true,
+          "xpath": "//select[@name='inquiry_type']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/contact"
+        },
+        {
+          "kind": "text area",
+          "words": [
+            "Message*",
+            "message"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//textarea[@name='message']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/contact"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Submit inquiry"
+          ],
+          "region": "main",
+          "form": "a form",
+          "noValidate": true,
+          "xpath": "//input[@value='Submit inquiry']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/contact"
+        },
+        {
+          "kind": "tel field",
+          "words": [
+            "Phone"
+          ],
+          "region": "main",
+          "form": "a form",
+          "noValidate": true,
+          "xpath": "//input[@name='phone']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/demo"
+        },
+        {
+          "kind": "dropdown",
+          "words": [
+            "Company Type*",
+            "0-2/company_type"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "options": [
+            "Insurance Carrier",
+            "MGA Aggregator",
+            "MGA/MGU"
+          ],
+          "noValidate": true,
+          "xpath": "//select[@name='0-2/company_type']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/demo"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Job title*",
+            "jobtitle"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@name='jobtitle']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/demo"
+        },
+        {
+          "kind": "dropdown",
+          "words": [
+            "Country*",
+            "primary_country"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "options": [
+            "United States",
+            "Afghanistan",
+            "Albania",
+            "Antarctica",
+            "Åland Islands"
+          ],
+          "noValidate": true,
+          "xpath": "//select[@name='primary_country']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/demo"
+        },
+        {
+          "kind": "text area",
+          "words": [
+            "Additional information related to your business needs",
+            "additional_information_related_to_your_business_needs"
+          ],
+          "region": "main",
+          "form": "a form",
+          "noValidate": true,
+          "xpath": "(//section[@id='form']//textarea)[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/demo"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Talk to sales"
+          ],
+          "region": "main",
+          "form": "a form",
+          "noValidate": true,
+          "xpath": "//input[@value='Talk to sales']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/demo"
+        }
+      ],
+      "why": {
+        "rule": "family-by-evidence",
+        "says": "its 2 pages read look alike (layout 81% the same, headings 17%), and every page shows the heading \"First name*\"; joined by: the layouts agree, with some headings shared (1 comparison)",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "research",
+      "name": "ResearchPage",
+      "urlPatterns": [
+        "/research"
+      ],
+      "pages": [
+        "https://www.federato.ai/research"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Research | Federato",
+      "sharedHeadings": [
+        "Your perspective matters",
+        "How submissions, claims, billing, and product work gets done today",
+        "Where existing tools or processes slow teams down",
+        "How teams make, track, and explain decisions",
+        "What people need from new workflows",
+        "Join the Federato research panel",
+        "Frequently asked questions"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /icp/mgaa, shares 59% of its layout and 13% of its headings)"
+      }
+    },
+    {
+      "id": "terms-of-use",
+      "name": "TermsOfUsePage",
+      "urlPatterns": [
+        "/terms-of-use"
+      ],
+      "pages": [
+        "https://www.federato.ai/terms-of-use"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Terms of use | Federato",
+      "sharedHeadings": [
+        "1. Legal Jurisdictions Only",
+        "2. General",
+        "3. Forward-looking and cautionary statements",
+        "4. Third Party Information",
+        "5. Linking to this Web Site",
+        "6. DISCLAIMER OF WARRANTY",
+        "7. LIMITATION OF LIABILITY",
+        "8. Applicable Law",
+        "Ready to get started?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /security-standards, shares 97% of its layout and 7% of its headings)"
+      }
+    },
+    {
+      "id": "icp",
+      "name": "IcpPage",
+      "urlPatterns": [
+        "/icp/*"
+      ],
+      "pages": [
+        "https://www.federato.ai/icp/carrier",
+        "https://www.federato.ai/icp/mga",
+        "https://www.federato.ai/icp/mgaa"
+      ],
+      "repeated": true,
+      "knownUrls": 3,
+      "titlePattern": "{name}",
+      "sharedHeadings": [
+        "Smarter, faster growth starts here",
+        "Frequently asked questions"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "article",
+          "count": 4,
+          "example": {
+            "from": "https://www.federato.ai/icp/carrier",
+            "to": "https://www.federato.ai/articles/carriers-underwriting-portfolio-visibility",
+            "href": "/articles/carriers-underwriting-portfolio-visibility",
+            "text": "How carriers leverage portfolio visibility to align underwriting decisions with…"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Play video"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Play video']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/icp/carrier"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Previous slide"
+          ],
+          "region": "main",
+          "disabled": true,
+          "browserDisabled": true,
+          "xpath": "//button[@aria-label='Previous slide']",
+          "stability": "Strong",
+          "pages": 2,
+          "seenOn": "https://www.federato.ai/icp/carrier"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Next slide"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Next slide']",
+          "stability": "Strong",
+          "pages": 2,
+          "seenOn": "https://www.federato.ai/icp/carrier"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Play video"
+          ],
+          "region": "main",
+          "xpath": "//div[div/div[normalize-space()='Grow capacity and your bottom line']]//button[normalize-space()='Play video']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/icp/mga"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Play video"
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='1 / 3']//button[normalize-space()='Play video']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/icp/mga"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Play video"
+          ],
+          "region": "main",
+          "xpath": "//div[div/div[normalize-space()='Nicole Hissong']]//button[normalize-space()='Play video']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/icp/mgaa"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Play video"
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='1 / 1']//button[normalize-space()='Play video']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/icp/mgaa"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 3 pages read look alike (layout 99% the same, headings 100%) and share the address pattern /icp/*; joined by: the headings agree, with some layout shared (3 comparisons)",
+        "joinedBy": [
+          {
+            "rule": "headings-agree",
+            "pairs": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "platform",
+      "name": "PlatformPage",
+      "urlPatterns": [
+        "/platform/*"
+      ],
+      "pages": [
+        "https://www.federato.ai/platform/policy-administration",
+        "https://www.federato.ai/platform/billing-payments",
+        "https://www.federato.ai/platform/claims",
+        "https://www.federato.ai/platform/product-studio",
+        "https://www.federato.ai/platform/control-tower",
+        "https://www.federato.ai/platform/partner-portals"
+      ],
+      "repeated": true,
+      "knownUrls": 8,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Everything you need, seamlessly connected",
+        "Turn insight into action",
+        "Frequently asked questions"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "article",
+          "count": 4,
+          "example": {
+            "from": "https://www.federato.ai/platform/billing-payments",
+            "to": "https://www.federato.ai/articles/why-insurance-billing-reconciliation-breaks-down-on-legacy-systems",
+            "href": "/articles/why-insurance-billing-reconciliation-breaks-down-on-legacy-systems",
+            "text": ""
+          }
+        },
+        {
+          "template": "guide",
+          "count": 1,
+          "example": {
+            "from": "https://www.federato.ai/platform/billing-payments",
+            "to": "https://www.federato.ai/guide/billing-payments",
+            "href": "/guide/billing-payments",
+            "text": ""
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Play video"
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='1 / 2']//button[normalize-space()='Play video']",
+          "stability": "OK",
+          "pages": 2,
+          "seenOn": "https://www.federato.ai/platform/policy-administration"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Previous slide"
+          ],
+          "region": "main",
+          "disabled": true,
+          "browserDisabled": true,
+          "xpath": "//button[@aria-label='Previous slide']",
+          "stability": "Strong",
+          "pages": 4,
+          "seenOn": "https://www.federato.ai/platform/policy-administration"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Next slide"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Next slide']",
+          "stability": "Strong",
+          "pages": 4,
+          "seenOn": "https://www.federato.ai/platform/policy-administration"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Play video"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Play video']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/platform/billing-payments"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 6 pages read look alike (layout 96% the same, headings 26%) and share the address pattern /platform/*; joined by: the layouts agree, with some headings shared (15 comparisons)",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 15
+          }
+        ]
+      }
+    },
+    {
+      "id": "resource",
+      "name": "ResourcePage",
+      "urlPatterns": [
+        "/resources/*"
+      ],
+      "pages": [
+        "https://www.federato.ai/resources/case-studies",
+        "https://www.federato.ai/resources/media",
+        "https://www.federato.ai/resources/guides"
+      ],
+      "repeated": true,
+      "knownUrls": 9,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Ready to get started?"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "article",
+          "count": 10,
+          "example": {
+            "from": "https://www.federato.ai/resources/case-studies",
+            "to": "https://www.federato.ai/articles/video-how-redline-runs-on-federato-to-bring-new-technology-and-capacity-to-latin-america-with-lloyds",
+            "href": "/articles/video-how-redline-runs-on-federato-to-bring-new-technology-and-capacity-to-latin-america-with-lloyds",
+            "text": ""
+          }
+        },
+        {
+          "template": "guide",
+          "count": 3,
+          "example": {
+            "from": "https://www.federato.ai/resources/guides",
+            "to": "https://www.federato.ai/guide/federato-control-tower",
+            "href": "/guide/federato-control-tower",
+            "text": "Get the brief"
+          }
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 3 pages read look alike (layout 91% the same, headings 100%) and share the address pattern /resources/*; joined by: the headings agree, with some layout shared (3 comparisons)",
+        "joinedBy": [
+          {
+            "rule": "headings-agree",
+            "pairs": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "article",
+      "name": "ArticlePage",
+      "urlPatterns": [
+        "/articles/*"
+      ],
+      "pages": [
+        "https://www.federato.ai/articles/goldman-sachs-100m-series-d",
+        "https://www.federato.ai/articles/carrier-management-agentic-ai-control-tower-launch",
+        "https://www.federato.ai/articles/why-insurance-billing-reconciliation-breaks-down-on-legacy-systems",
+        "https://www.federato.ai/articles/federato-named-to-the-insurtech100-for-the-fourth-time",
+        "https://www.federato.ai/articles/voice-of-insurance-respecting-the-problem-of-insurance-with-will-ross",
+        "https://www.federato.ai/articles/agentic-ai-insurance-use-cases",
+        "https://www.federato.ai/articles/how-qbe-na-is-digitally-transforming-underwriting-with-federato",
+        "https://www.federato.ai/articles/build-reinsurer-confidence-ai-native",
+        "https://www.federato.ai/articles/insurtech-insights-agentic-ai-insurance",
+        "https://www.federato.ai/articles/sapiens-competitors",
+        "https://www.federato.ai/articles/frederick-mutual-insurance-embarks-on-ai-powered-transformation-with-federato",
+        "https://www.federato.ai/articles/full-policy-lifecycle-modernizes-insurance-operations",
+        "https://www.federato.ai/articles/5-signs-underwriting-process-needs-improvement",
+        "https://www.federato.ai/articles/duckcreek-vs-guidewire",
+        "https://www.federato.ai/articles/why-some-insurance-ai-fails-and-what-actually-scales",
+        "https://www.federato.ai/articles/the-agentic-ai-foundation",
+        "https://www.federato.ai/articles/solving-submission-intake-bottleneck",
+        "https://www.federato.ai/articles/why-most-insurers-are-spending-more-on-ai-but-not-getting-more-value",
+        "https://www.federato.ai/articles/hyundai-and-hawaiian-hurricane-insurance-a-case-study",
+        "https://www.federato.ai/articles/carriers-underwriting-portfolio-visibility",
+        "https://www.federato.ai/articles/mitigate-adverse-risk-selection",
+        "https://www.federato.ai/articles/guidewire-competitors",
+        "https://www.federato.ai/articles/federato-raises-100-million-series-d-led-by-goldman-sachs",
+        "https://www.federato.ai/articles/video-how-redline-runs-on-federato-to-bring-new-technology-and-capacity-to-latin-america-with-lloyds"
+      ],
+      "repeated": true,
+      "knownUrls": 104,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Ready to get started?"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "article",
+          "count": 26,
+          "example": {
+            "from": "https://www.federato.ai/articles/carrier-management-agentic-ai-control-tower-launch",
+            "to": "https://www.federato.ai/articles/federato-named-to-the-insurtech100-for-the-fourth-time",
+            "href": "/articles/federato-named-to-the-insurtech100-for-the-fourth-time",
+            "text": ""
+          }
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 24 pages read look alike (layout 90% the same, headings 17%) and share the address pattern /articles/*; joined by: a listing: nearly the same layout, in one folder pattern (184 comparisons); the layouts agree, with some headings shared (46 comparisons); the headings agree, with some layout shared (12 comparisons); 34 comparisons held by no rule",
+        "joinedBy": [
+          {
+            "rule": "listing-folder",
+            "pairs": 184
+          },
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 46
+          },
+          {
+            "rule": "headings-agree",
+            "pairs": 12
+          }
+        ],
+        "apart": 34
+      }
+    },
+    {
+      "id": "guide",
+      "name": "GuidePage",
+      "urlPatterns": [
+        "/guide/*"
+      ],
+      "pages": [
+        "https://www.federato.ai/guide/2026-state-of-p-c-insurance-technology-what-it-costs-the-p-l",
+        "https://www.federato.ai/guide/federato-control-tower",
+        "https://www.federato.ai/guide/billing-payments"
+      ],
+      "repeated": true,
+      "knownUrls": 7,
+      "titlePattern": null,
+      "sharedHeadings": [],
+      "inMenu": false,
+      "linksTo": [],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 3 pages read look alike (layout 98% the same, headings 0% alike once each page's own name is set aside; none is on every page) and share the address pattern /guide/*; joined by: a listing: nearly the same layout, in one folder pattern (3 comparisons)",
+        "joinedBy": [
+          {
+            "rule": "listing-folder",
+            "pairs": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "library",
+      "name": "LibraryPage",
+      "urlPatterns": [
+        "/library/*/*"
+      ],
+      "pages": [
+        "https://www.federato.ai/library/category/underwriting-guidelines-by-policy-type",
+        "https://www.federato.ai/library/subcategory/workers-compensation-compliance",
+        "https://www.federato.ai/library/subcategory/auto-transportation-underwriting",
+        "https://www.federato.ai/library/subcategory/geospatial-environmental-risk",
+        "https://www.federato.ai/library/category/policy-specific-compliance-regulation",
+        "https://www.federato.ai/library/category/risk-classification-exposure-analysis"
+      ],
+      "repeated": true,
+      "knownUrls": 17,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Ready to get started?",
+        "Business Email*",
+        "First Name*",
+        "Last Name*",
+        "Company name*"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "library",
+          "count": 18,
+          "example": {
+            "from": "https://www.federato.ai/library/category/underwriting-guidelines-by-policy-type",
+            "to": "https://www.federato.ai/library/subcategory/auto-transportation-underwriting",
+            "href": "/library/subcategory/auto-transportation-underwriting",
+            "text": "See articles"
+          }
+        },
+        {
+          "template": "library-post",
+          "count": 3,
+          "example": {
+            "from": "https://www.federato.ai/library/subcategory/auto-transportation-underwriting",
+            "to": "https://www.federato.ai/library/post/the-new-era-of-data-driven-rating-and-safety-solutions-in-commercial-auto-insurance",
+            "href": "/library/post/the-new-era-of-data-driven-rating-and-safety-solutions-in-commercial-auto-insurance",
+            "text": "Browse"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "tab",
+          "words": [
+            "Risk Classification & Exposure Analysis"
+          ],
+          "region": "main",
+          "xpath": "//a[@id='risk-classification-exposure-analysis']",
+          "stability": "Strong",
+          "pages": 3,
+          "seenOn": "https://www.federato.ai/library/category/underwriting-guidelines-by-policy-type"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "Forms, Filings & Documentation"
+          ],
+          "region": "main",
+          "xpath": "//a[@id='forms-filings-documentation']",
+          "stability": "Strong",
+          "pages": 3,
+          "seenOn": "https://www.federato.ai/library/category/underwriting-guidelines-by-policy-type"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "Underwriting Guidelines by Policy Type"
+          ],
+          "region": "main",
+          "xpath": "//a[@id='underwriting-guidelines-by-policy-type']",
+          "stability": "Strong",
+          "pages": 3,
+          "seenOn": "https://www.federato.ai/library/category/underwriting-guidelines-by-policy-type"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "Policy-Specific Compliance & Regulation"
+          ],
+          "region": "main",
+          "xpath": "//a[@id='policy-specific-compliance-regulation']",
+          "stability": "Strong",
+          "pages": 3,
+          "seenOn": "https://www.federato.ai/library/category/underwriting-guidelines-by-policy-type"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 6 pages read look alike (layout 89% the same, headings 100%) and share the address pattern /library/*/*; joined by: the headings agree, with some layout shared (15 comparisons)",
+        "joinedBy": [
+          {
+            "rule": "headings-agree",
+            "pairs": 15
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-post",
+      "name": "LibraryPostPage",
+      "urlPatterns": [
+        "/library/post/*"
+      ],
+      "pages": [
+        "https://www.federato.ai/library/post/parcel-level-intelligence-the-missing-element-in-traditional-underwriting",
+        "https://www.federato.ai/library/post/supplemental-apps-by-line-elevating-underwriting-precision-across-industries",
+        "https://www.federato.ai/library/post/osha-violations-the-direct-impact-on-insurance-premiums",
+        "https://www.federato.ai/library/post/next-generation-underwriting-for-hybrid-business-models",
+        "https://www.federato.ai/library/post/modernizing-risk-assessment-for-smoke-damage-underwriting",
+        "https://www.federato.ai/library/post/rethinking-additional-insured-endorsements-for-modern-risk-management",
+        "https://www.federato.ai/library/post/legacy-system-risk-modernizing-sic-to-naics-code-mapping",
+        "https://www.federato.ai/library/post/how-iso-fire-protection-ratings-drive-optimal-insurance-pricing",
+        "https://www.federato.ai/library/post/the-new-era-of-data-driven-rating-and-safety-solutions-in-commercial-auto-insurance",
+        "https://www.federato.ai/library/post/acord-forms-evolution-streamlining-data-processes-for-modern-insurers"
+      ],
+      "repeated": true,
+      "knownUrls": 46,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Ready to get started?"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "library-post",
+          "count": 90,
+          "example": {
+            "from": "https://www.federato.ai/library/post/parcel-level-intelligence-the-missing-element-in-traditional-underwriting",
+            "to": "https://www.federato.ai/library/post/modernizing-risk-assessment-for-smoke-damage-underwriting",
+            "href": "/library/post/modernizing-risk-assessment-for-smoke-damage-underwriting",
+            "text": "Modernizing Risk Assessment For Smoke Damage Underwriting"
+          }
+        },
+        {
+          "template": "library",
+          "count": 11,
+          "example": {
+            "from": "https://www.federato.ai/library/post/parcel-level-intelligence-the-missing-element-in-traditional-underwriting",
+            "to": "https://www.federato.ai/library/category/risk-classification-exposure-analysis",
+            "href": "/library/category/risk-classification-exposure-analysis",
+            "text": "Risk Classification & Exposure Analysis"
+          }
+        },
+        {
+          "template": "article",
+          "count": 1,
+          "example": {
+            "from": "https://www.federato.ai/library/post/supplemental-apps-by-line-elevating-underwriting-precision-across-industries",
+            "to": "https://www.federato.ai/articles/5-signs-underwriting-process-needs-improvement",
+            "href": "https://www.federato.ai/articles/5-signs-underwriting-process-needs-improvement",
+            "text": "Data Intake"
+          }
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 10 pages read look alike (layout 99% the same, headings 3%) and share the address pattern /library/post/*; joined by: a listing: nearly the same layout, in one folder pattern (45 comparisons)",
+        "joinedBy": [
+          {
+            "rule": "listing-folder",
+            "pairs": 45
+          }
+        ]
+      }
+    },
+    {
+      "id": "webinar",
+      "name": "WebinarPage",
+      "urlPatterns": [
+        "/webinars/*"
+      ],
+      "pages": [
+        "https://www.federato.ai/webinars/transforming-insurance-ai-native-future",
+        "https://www.federato.ai/webinars/frankensteins-monster"
+      ],
+      "repeated": true,
+      "knownUrls": 2,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "First name*",
+        "Last name*",
+        "Job title*",
+        "Company name*",
+        "Company Email*",
+        "Speakers"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "text field",
+          "words": [
+            "First name*",
+            "firstname"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@name='firstname']",
+          "stability": "Strong",
+          "pages": 2,
+          "seenOn": "https://www.federato.ai/webinars/transforming-insurance-ai-native-future"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Last name*",
+            "lastname"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@name='lastname']",
+          "stability": "Strong",
+          "pages": 2,
+          "seenOn": "https://www.federato.ai/webinars/transforming-insurance-ai-native-future"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Job title*",
+            "jobtitle"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@name='jobtitle']",
+          "stability": "Strong",
+          "pages": 2,
+          "seenOn": "https://www.federato.ai/webinars/transforming-insurance-ai-native-future"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Company name*",
+            "company"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@name='company']",
+          "stability": "Strong",
+          "pages": 2,
+          "seenOn": "https://www.federato.ai/webinars/transforming-insurance-ai-native-future"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Company Email*",
+            "email"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 2,
+          "seenOn": "https://www.federato.ai/webinars/transforming-insurance-ai-native-future"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Watch now"
+          ],
+          "region": "main",
+          "form": "a form",
+          "noValidate": true,
+          "xpath": "//input[@value='Watch now']",
+          "stability": "OK",
+          "pages": 2,
+          "seenOn": "https://www.federato.ai/webinars/transforming-insurance-ai-native-future"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 2 pages read look alike (layout 97% the same, headings 86%) and share the address pattern /webinars/*; joined by: the headings agree, with some layout shared (1 comparison)",
+        "joinedBy": [
+          {
+            "rule": "headings-agree",
+            "pairs": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "security-standards",
+      "name": "SecurityStandardsPage",
+      "urlPatterns": [
+        "/security-standards"
+      ],
+      "pages": [
+        "https://www.federato.ai/security-standards"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Security Standards | Federato",
+      "sharedHeadings": [
+        "1.0. Federato Security Standards",
+        "2.0. Governance. Federato will maintain a governance program which includes:",
+        "11.0. Audit and Testing.",
+        "12.0. Disposal.",
+        "15.0. Shared Security Model.",
+        "Ready to get started?"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /resources/case-studies, shares 88% of its layout and 17% of its headings)"
+      }
+    },
+    {
+      "id": "dwic",
+      "name": "DwicPage",
+      "urlPatterns": [
+        "/dwic"
+      ],
+      "pages": [
+        "https://www.federato.ai/dwic"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Meet with Federato at DWIC | Federato",
+      "sharedHeadings": [
+        "Meet with Federato at DWIC"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Schedule a meeting"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Schedule a meeting']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/dwic"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /london-markets-conference, shares 100% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "connected-claims-usa",
+      "name": "ConnectedClaimsUsaPage",
+      "urlPatterns": [
+        "/connected-claims-usa-2026"
+      ],
+      "pages": [
+        "https://www.federato.ai/connected-claims-usa-2026"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Meet with Federato at Reuters Connected Claims USA 2026 | Federato",
+      "sharedHeadings": [
+        "Meet with Federato at Reuters Connected Claims USA 2026"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Schedule a meeting"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Schedule a meeting']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/connected-claims-usa-2026"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Schedule a 1:1 Meeting"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Schedule a 1:1 Meeting']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/connected-claims-usa-2026"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /dwic, shares 74% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "london-markets-conference",
+      "name": "LondonMarketsConferencePage",
+      "urlPatterns": [
+        "/london-markets-conference"
+      ],
+      "pages": [
+        "https://www.federato.ai/london-markets-conference"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Meet with Federato at London Markets Conference | Federato",
+      "sharedHeadings": [
+        "Meet with Federato at London Markets Conference"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Schedule a meeting"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Schedule a meeting']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.federato.ai/london-markets-conference"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /dwic, shares 100% of its layout and 0% of its headings)"
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://www.federato.ai/privacy",
+      "reason": "duplicate of https://www.federato.ai/privacy-policy"
+    },
+    {
+      "url": "https://www.federato.ai/product-tour",
+      "reason": "duplicate of https://www.federato.ai/demo"
+    }
+  ],
+  "consent": "#CybotCookiebotDialogBodyButtonAccept",
+  "userAgent": "Mozilla/5.0 (compatible; SuiteBuilder/1.0; +https://github.com/Ghost-in-the-Kernel-Labs/Ghost-in-the-Kernel-Labs-suite-builder-docs)",
+  "findings": [
+    {
+      "code": "SITE-07",
+      "severity": "major",
+      "title": "At least 39 links and buttons on 46 pages have nothing for a screen reader to say",
+      "where": [
+        {
+          "url": "https://www.federato.ai/blog",
+          "says": "`<a href=\"/articles/insurance-product-configuration-tools\">`, on 14 pages: /blog, /articles/why-insurance-billing-reconciliation-breaks-down-on-legacy-systems, /articles/agentic-ai-insurance-use-cases and 11 more"
+        },
+        {
+          "url": "https://www.federato.ai/blog",
+          "says": "`<a href=\"/articles/sapiens-competitors\">`, on 13 pages: /blog, /articles/why-insurance-billing-reconciliation-breaks-down-on-legacy-systems, /articles/agentic-ai-insurance-use-cases and 10 more"
+        },
+        {
+          "url": "https://www.federato.ai/articles/why-insurance-billing-reconciliation-breaks-down-on-legacy-systems",
+          "says": "`<a href=\"/articles/majesco-competitors\">`, on 13 pages: /articles/why-insurance-billing-reconciliation-breaks-down-on-legacy-systems, /articles/agentic-ai-insurance-use-cases, /articles/build-reinsurer-confidence-ai-native and 10 more"
+        },
+        {
+          "url": "https://www.federato.ai/contact",
+          "says": "`<a href=\"/\">`, on 10 pages: /contact, /demo, /guide/2026-state-of-p-c-insurance-technology-what-it-costs-the-p-l and 7 more"
+        },
+        {
+          "url": "https://www.federato.ai/london-market",
+          "says": "`<a href=\"/articles/76-of-london-market-firms-expect-core-sy…`, on 9 pages: /london-market, /about, /resources/media and 6 more"
+        },
+        {
+          "url": "https://www.federato.ai/about",
+          "says": "`<a href=\"/articles/federato-in-2026-insurtech-50\">`, on 8 pages: /about, /resources/media, /articles/carrier-management-agentic-ai-control-tower-launch and 5 more"
+        },
+        {
+          "url": "https://www.federato.ai/about",
+          "says": "`<a href=\"/articles/federato-named-to-the-insurtech100-for-t…`, on 7 pages: /about, /resources/media, /articles/carrier-management-agentic-ai-control-tower-launch and 4 more"
+        },
+        {
+          "url": "https://www.federato.ai/resources/case-studies",
+          "says": "`<a href=\"/articles/propeller-streamlines-surety-bonding-wit…`, on 5 pages: /resources/case-studies, /articles/how-qbe-na-is-digitally-transforming-underwriting-with-federato, /articles/frederick-mutual-insurance-embarks-on-ai-powered-transformation-with-federato and 2 more"
+        },
+        {
+          "url": "https://www.federato.ai/resources/case-studies",
+          "says": "`<a href=\"/articles/redline-deploys-federato-to-secure-cover…`, on 5 pages: /resources/case-studies, /articles/how-qbe-na-is-digitally-transforming-underwriting-with-federato, /articles/frederick-mutual-insurance-embarks-on-ai-powered-transformation-with-federato and 2 more"
+        },
+        {
+          "url": "https://www.federato.ai/resources/case-studies",
+          "says": "`<a href=\"/articles/video-how-redline-runs-on-federato-to-br…`, on 4 pages: /resources/case-studies, /articles/how-qbe-na-is-digitally-transforming-underwriting-with-federato, /articles/frederick-mutual-insurance-embarks-on-ai-powered-transformation-with-federato and 1 more"
+        },
+        {
+          "url": "https://www.federato.ai/blog",
+          "says": "`<a href=\"/articles/introducing-federato-claims\">`, on 3 pages: /blog, /platform/claims, /articles/goldman-sachs-100m-series-d"
+        },
+        {
+          "url": "https://www.federato.ai/platform/policy-administration",
+          "says": "`<a href=\"/resources/state-of-pc-insurance-technology\">`, on 3 pages: /platform/policy-administration, /platform/control-tower, /platform/partner-portals"
+        },
+        {
+          "url": "https://www.federato.ai/blog",
+          "says": "`<a href=\"/articles/why-most-insurers-are-spending-more-on-a…`, on 2 pages: /blog, /platform/product-studio"
+        },
+        {
+          "url": "https://www.federato.ai/platform/policy-administration",
+          "says": "`<a href=\"/articles/shadow-ai-pc-insurance-employee-usage\">`, on 2 pages: /platform/policy-administration, /platform/partner-portals"
+        },
+        {
+          "url": "https://www.federato.ai/platform/policy-administration",
+          "says": "`<a href=\"/articles/why-ai-wont-ruin-insurers-secret-sauce-a…`, on 2 pages: /platform/policy-administration, /platform/product-studio"
+        },
+        {
+          "url": "https://www.federato.ai/resources/case-studies",
+          "says": "`<a href=\"/articles/video-how-velocity-reinvented-submission…`, on 2 pages: /resources/case-studies, /articles/video-how-redline-runs-on-federato-to-bring-new-technology-and-capacity-to-latin-america-with-lloyds"
+        },
+        {
+          "url": "https://www.federato.ai/resources/media",
+          "says": "`<a href=\"/articles/federato-releases-2026-state-of-p-c-insu…`, on 2 pages: /resources/media, /articles/federato-named-to-the-insurtech100-for-the-fourth-time"
+        },
+        {
+          "url": "https://www.federato.ai/london-market",
+          "says": "`<a href=\"/guide/london-market-platform-brief\">`"
+        },
+        {
+          "url": "https://www.federato.ai/london-market",
+          "says": "`<a href=\"/resources/london-market-execution-gap-report\">`"
+        },
+        {
+          "url": "https://www.federato.ai/events",
+          "says": "`<a href=\"/webinars/frankensteins-monster\">`"
+        },
+        {
+          "url": "https://www.federato.ai/events",
+          "says": "`<a href=\"/london-markets-conference\">`"
+        },
+        {
+          "url": "https://www.federato.ai/events",
+          "says": "`<a href=\"/connected-claims-usa-2026\">`"
+        },
+        {
+          "url": "https://www.federato.ai/events",
+          "says": "`<a href=\"/webinars/transforming-insurance-ai-native-future\">`"
+        },
+        {
+          "url": "https://www.federato.ai/events",
+          "says": "`<a href=\"/dwic\">`"
+        },
+        {
+          "url": "https://www.federato.ai/blog",
+          "says": "`<a href=\"/articles/why-insurance-ai-hasnt-transformed-the-w…`"
+        },
+        {
+          "url": "https://www.federato.ai/platform/billing-payments",
+          "says": "`<a href=\"/guide/billing-payments\">`"
+        },
+        {
+          "url": "https://www.federato.ai/platform/billing-payments",
+          "says": "`<a href=\"/articles/why-insurance-billing-reconciliation-bre…`"
+        },
+        {
+          "url": "https://www.federato.ai/platform/billing-payments",
+          "says": "`<a href=\"/articles/billing-payments\">`"
+        },
+        {
+          "url": "https://www.federato.ai/platform/claims",
+          "says": "`<a href=\"/guide/federato-claims-solution-brief\">`"
+        },
+        {
+          "url": "https://www.federato.ai/platform/claims",
+          "says": "`<a href=\"/articles/what-your-claims-system-misses-while-cla…`"
+        },
+        {
+          "url": "https://www.federato.ai/platform/product-studio",
+          "says": "`<a href=\"/articles/product-studio\">`"
+        },
+        {
+          "url": "https://www.federato.ai/platform/control-tower",
+          "says": "`<a href=\"/articles/introducing-control-tower\">`"
+        },
+        {
+          "url": "https://www.federato.ai/platform/control-tower",
+          "says": "`<a href=\"/articles/carriers-underwriting-portfolio-visibili…`"
+        },
+        {
+          "url": "https://www.federato.ai/platform/partner-portals",
+          "says": "`<a href=\"/articles/the-agentic-ai-foundation\">`"
+        },
+        {
+          "url": "https://www.federato.ai/resources/case-studies",
+          "says": "`<a href=\"/articles/how-hdvi-moves-faster-with-federato\">`"
+        },
+        {
+          "url": "https://www.federato.ai/resources/media",
+          "says": "`<a href=\"/articles/federato-named-to-the-worlds-top-fintech…`"
+        },
+        {
+          "url": "https://www.federato.ai/articles/goldman-sachs-100m-series-d",
+          "says": "`<a href=\"/articles/federato-verisk-bringing-market-standard…`"
+        },
+        {
+          "url": "https://www.federato.ai/articles/goldman-sachs-100m-series-d",
+          "says": "`<a href=\"/articles/keep-pedaling-the-culture-behind-federat…`"
+        },
+        {
+          "url": "https://www.federato.ai/articles/sapiens-competitors",
+          "says": "`<a href=\"/articles/sapiens-vs-guidewire\">`"
+        }
+      ],
+      "listed": [
+        "link or button",
+        "links and buttons"
+      ],
+      "unlisted": "Up to 50 more may not be listed: the crawl notes the first 5 different ones on each page (/blog showed 27, 5 listed; /resources/media showed 24, 5 listed; /resources/case-studies showed 11, 5 listed; and 1 more page).",
+      "why": "A blind visitor hears only \"link\" or \"button\", with no idea where it goes or what it does. Accessibility audits flag it under WCAG 4.1.2 (Name, Role, Value), the standard that laws such as the ADA and the European Accessibility Act are commonly measured by; an automated read shows a likely barrier, not a legal finding, so a person confirms each one.",
+      "fix": "Give each one words: visible text, an aria-label, or an alt on the image inside it (an icon link to a cart: aria-label=\"Cart\")."
+    },
+    {
+      "code": "SITE-33",
+      "severity": "major",
+      "listed": [
+        "link",
+        "links"
+      ],
+      "title": "2 links to other sites lead nowhere: the pages are gone",
+      "where": [
+        {
+          "url": "https://research.federato.ai/federato/panelsurvey?origin=website",
+          "says": "answered 404; linked from /research",
+          "link": {
+            "paths": [],
+            "status": 404,
+            "answer": "answered 404",
+            "from": [
+              "/research"
+            ],
+            "more": 0,
+            "why": "broken"
+          },
+          "offSite": true
+        },
+        {
+          "url": "http://www.frederickmutual/",
+          "says": "its name did not resolve, twice, at least 10 seconds apart: the site is gone; linked from /articles/frederick-mutual-insurance-embarks-on-ai-powered-transformation-with-federato",
+          "link": {
+            "paths": [],
+            "status": null,
+            "answer": "its name did not resolve, twice, at least 10 seconds apart: the site is gone",
+            "from": [
+              "/articles/frederick-mutual-insurance-embarks-on-ai-powered-transformation-with-federato"
+            ],
+            "more": 0,
+            "why": "broken"
+          },
+          "offSite": true
+        }
+      ],
+      "why": "Sites move and close: a visitor who follows one of these links meets an error page, or nothing at all, on someone else's site, reached from this one.",
+      "fix": "Point each link at where the page lives now, or take it out. The suite's link report asks every one again on each run, and fails when one that answered stops."
+    },
+    {
+      "code": "SITE-15",
+      "severity": "minor",
+      "title": "39 pages have no main heading; 1 page has several main headings (h1)",
+      "where": [
+        {
+          "url": "https://www.federato.ai/library",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/london-market",
+          "says": "2 h1: `The AI-native core for the London Market`, `The London Insurance Market's Execution Gap: AI Ambition and Core Technology`"
+        },
+        {
+          "url": "https://www.federato.ai/platform-overview",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/events",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/blog",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/contact",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/demo",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/research",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/terms-of-use",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/icp/carrier",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/icp/mga",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/icp/mgaa",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/platform/policy-administration",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/platform/billing-payments",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/platform/claims",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/platform/product-studio",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/platform/control-tower",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/platform/partner-portals",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/resources/case-studies",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/resources/media",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/resources/guides",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/library/category/underwriting-guidelines-by-policy-type",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/library/subcategory/workers-compensation-compliance",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/library/subcategory/auto-transportation-underwriting",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/library/subcategory/geospatial-environmental-risk",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/library/post/parcel-level-intelligence-the-missing-element-in-traditional-underwriting",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/library/post/supplemental-apps-by-line-elevating-underwriting-precision-across-industries",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/library/post/osha-violations-the-direct-impact-on-insurance-premiums",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/library/category/policy-specific-compliance-regulation",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/webinars/transforming-insurance-ai-native-future",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/security-standards",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/library/category/risk-classification-exposure-analysis",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/webinars/frankensteins-monster",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/library/post/next-generation-underwriting-for-hybrid-business-models",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/library/post/modernizing-risk-assessment-for-smoke-damage-underwriting",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/library/post/rethinking-additional-insured-endorsements-for-modern-risk-management",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/library/post/legacy-system-risk-modernizing-sic-to-naics-code-mapping",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/library/post/how-iso-fire-protection-ratings-drive-optimal-insurance-pricing",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/library/post/the-new-era-of-data-driven-rating-and-safety-solutions-in-commercial-auto-insurance",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.federato.ai/library/post/acord-forms-evolution-streamlining-data-processes-for-modern-insurers",
+          "says": "no h1 with words shown"
+        }
+      ],
+      "why": "Screen reader users jump to the h1 to learn what a page is, and search engines read it as the page's subject; none, or several competing, says neither.",
+      "fix": "Give each page one h1 naming what it shows; the site's name in the header is not it."
+    },
+    {
+      "code": "SITE-17",
+      "severity": "minor",
+      "title": "11 pages have no description for search results; 6 pages share a description with pages that differ",
+      "where": [
+        {
+          "url": "https://www.federato.ai/library",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.federato.ai/contact",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.federato.ai/icp/carrier",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.federato.ai/icp/mga",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.federato.ai/icp/mgaa",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.federato.ai/platform/policy-administration",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.federato.ai/platform/billing-payments",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.federato.ai/platform/claims",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.federato.ai/platform/product-studio",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.federato.ai/platform/control-tower",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.federato.ai/platform/partner-portals",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.federato.ai/why-federato",
+          "says": "shares `Learn about Federato, an AI-native insurance technology c...`"
+        },
+        {
+          "url": "https://www.federato.ai/platform-overview",
+          "says": "shares `Learn about Federato, an AI-native insurance technology c...`"
+        },
+        {
+          "url": "https://www.federato.ai/resources/case-studies",
+          "says": "shares `The latest news and updates on RiskOps and Federato.`"
+        },
+        {
+          "url": "https://www.federato.ai/resources/media",
+          "says": "shares `The latest news and updates on RiskOps and Federato.`"
+        },
+        {
+          "url": "https://www.federato.ai/dwic",
+          "says": "shares `Meet our team and learn how Federato's AI-native platform...`"
+        },
+        {
+          "url": "https://www.federato.ai/london-markets-conference",
+          "says": "shares `Meet our team and learn how Federato's AI-native platform...`"
+        }
+      ],
+      "why": "Search results show the description under the title; without one, the search engine picks a line of the page, often the menu or a cookie notice.",
+      "fix": "Give each page a <meta name=\"description\"> of a sentence or two saying what it offers."
+    },
+    {
+      "code": "SITE-03",
+      "severity": "minor",
+      "listed": [
+        "link",
+        "links"
+      ],
+      "title": "3 of the site's own links redirect before they arrive",
+      "where": [
+        {
+          "url": "https://www.federato.ai/privacy",
+          "says": "301 to /privacy-policy"
+        },
+        {
+          "url": "https://www.federato.ai/product-tour",
+          "says": "301 to /demo"
+        },
+        {
+          "url": "https://www.federato.ai/articles/grow-the-right-business-how-to-mitigate-adverse-risk-selection",
+          "says": "301 to /articles/mitigate-adverse-risk-selection"
+        }
+      ],
+      "why": "Every click on one of these links costs an extra round trip before the page starts loading, and search engines see one page at two addresses.",
+      "fix": "Link to each page's final address (with or without its trailing slash, as the server serves it)."
+    },
+    {
+      "code": "SITE-41",
+      "severity": "minor",
+      "title": "1 form field on 1 page has no visible label, only a placeholder",
+      "where": [
+        {
+          "url": "https://www.federato.ai/blog",
+          "says": "`<input name=\"Search-articles\">`"
+        }
+      ],
+      "listed": [
+        "form field",
+        "form fields"
+      ],
+      "why": "A screen reader reads the placeholder out, so the field is named; but the placeholder vanishes once typing starts, so a visitor who looks back cannot see what the field was for, and placeholder text is often too faint to read. Accessibility audits flag it.",
+      "fix": "Give each field a visible <label for=\"its id\">; keep the placeholder, if at all, as an example of what to type."
+    },
+    {
+      "code": "SITE-13",
+      "severity": "minor",
+      "title": "1 image on 1 page has no alt text",
+      "where": [
+        {
+          "url": "https://www.federato.ai/articles/why-most-insurers-are-spending-more-on-ai-but-not-getting-more-value",
+          "says": "`<img src=\"https://cdn.prod.website-files.com/68d409d44c6888…`"
+        }
+      ],
+      "listed": [
+        "image",
+        "images"
+      ],
+      "repeated": "Each line stands for every one alike on a page: /articles/why-most-insurers-are-spending-more-on-ai-but-not-getting-more-value has 2 like the one listed.",
+      "why": "A screen reader reads the file name instead, or nothing; search engines lose the words that say what the image shows.",
+      "fix": "Add alt=\"what the image shows\"; for an image that is decoration only, alt=\"\"."
+    },
+    {
+      "code": "SITE-42",
+      "severity": "info",
+      "title": "2 pages do not scroll for a script or a test: the content is taller than the window, and what is below the first screen moves only with the wheel",
+      "where": [
+        {
+          "url": "https://www.federato.ai/dwic",
+          "says": "no link is below the first screen"
+        },
+        {
+          "url": "https://www.federato.ai/london-markets-conference",
+          "says": "no link is below the first screen"
+        }
+      ],
+      "why": "Each page keeps its document as tall as the window and moves the content itself as the wheel turns: scrolling an element into view, as a test or a link to a part of the page does, moves nothing, so a test reaches only what the first screen shows.",
+      "fix": "Let the document scroll and move the content with the page's own scroll position (smooth-scroll scripts can be set to); until then, the links below the first screen are followed by the crawl but are no test's route."
+    },
+    {
+      "code": "SITE-24",
+      "severity": "minor",
+      "unconfirmed": true,
+      "listed": [
+        "missing header",
+        "missing headers"
+      ],
+      "title": "3 security headers no page sends: unconfirmed (what every free site checker reports)",
+      "where": [
+        {
+          "url": "https://www.federato.ai/",
+          "says": "no page of the site sends Strict-Transport-Security (without it, browsers are not told to keep to https)"
+        },
+        {
+          "url": "https://www.federato.ai/",
+          "says": "no page of the site sends Content-Security-Policy (without it, nothing limits which scripts a page may run)"
+        },
+        {
+          "url": "https://www.federato.ai/",
+          "says": "no page of the site sends X-Frame-Options or frame-ancestors (without it, another site can frame the page to trick a click)"
+        }
+      ],
+      "why": "Each header closes off one way the site could be misused (a downgrade to http, a script slipped in, the site framed in another to trick a click). A missing one is a weaker defence, not a sign the site has been attacked; security reviews ask for them, and each costs a line of server configuration.",
+      "fix": "Add the missing headers in the web server or the CDN (one setting each), starting with Strict-Transport-Security."
+    },
+    {
+      "code": "SITE-29",
+      "severity": "minor",
+      "unconfirmed": true,
+      "listed": [
+        "address",
+        "addresses"
+      ],
+      "title": "The site publishes no security.txt, the file that tells security researchers whom to contact: unconfirmed (what every free site checker reports)",
+      "where": [
+        {
+          "url": "https://www.federato.ai/.well-known/security.txt",
+          "says": "answered 404"
+        }
+      ],
+      "why": "Researchers who find a security problem look for /.well-known/security.txt to know whom to tell (RFC 9116); without it they may not report it, or report it publicly.",
+      "fix": "Publish /.well-known/security.txt with a Contact line (an email address or a form) and an Expires line."
+    },
+    {
+      "code": "SITE-39",
+      "severity": "info",
+      "unconfirmed": true,
+      "listed": [
+        "link",
+        "links"
+      ],
+      "title": "4 links to other sites did not answer the crawler, or did not resolve from this computer: unconfirmed (many sites block automated visitors); open each in a browser",
+      "where": [
+        {
+          "url": "https://simpli.fi/site-privacy-policy/",
+          "says": "its name did not resolve from this computer (try again later); linked from /, /privacy-policy, /library, /why-federato, /london-market and 69 more; only in a closed part of the page",
+          "offSite": true
+        },
+        {
+          "url": "https://www.socotra.com/",
+          "says": "no answer in time, asked twice; linked from /articles/sapiens-competitors, /articles/guidewire-competitors",
+          "offSite": true
+        },
+        {
+          "url": "https://www.businesswire.com/news/home/20251118957886/en/Federato-Raises-%24100-Million-Series-D-Led-by-Growth-Equity-at-Goldman-Sachs-Alternatives",
+          "says": "no answer in time, asked twice; linked from /articles/goldman-sachs-100m-series-d",
+          "offSite": true
+        },
+        {
+          "url": "https://www.lloyds.com/market-resources/delegated-authorities/market-knowledge/oversight-and-monitoring-of-contracts",
+          "says": "its name did not resolve from this computer (try again later); linked from /articles/agentic-ai-insurance-use-cases",
+          "offSite": true
+        }
+      ],
+      "why": "Many sites block an automated visitor, or answer it slowly, while they answer a person: the crawler cannot tell a site that turned it away from one that is down, so this is not said as a fact. A name that did not resolve may be this computer's name lookup failing for a while, not the site gone.",
+      "fix": "Open each in a browser. If it does not load there either, point the link at where the page lives now, or take it out."
+    }
+  ],
+  "siteControls": [
+    {
+      "kind": "email field",
+      "words": [
+        "Business Email*",
+        "email"
+      ],
+      "region": "footer",
+      "form": "a form",
+      "required": true,
+      "noValidate": true,
+      "xpath": "//input[@name='email']",
+      "stability": "Strong",
+      "scrolled": true,
+      "pages": 62,
+      "seenOn": "https://www.federato.ai/"
+    },
+    {
+      "kind": "text field",
+      "words": [
+        "First Name*",
+        "firstname"
+      ],
+      "region": "footer",
+      "form": "a form",
+      "required": true,
+      "noValidate": true,
+      "xpath": "//input[@name='firstname']",
+      "stability": "Strong",
+      "scrolled": true,
+      "pages": 62,
+      "seenOn": "https://www.federato.ai/"
+    },
+    {
+      "kind": "text field",
+      "words": [
+        "Last Name*",
+        "lastname"
+      ],
+      "region": "footer",
+      "form": "a form",
+      "required": true,
+      "noValidate": true,
+      "xpath": "//input[@name='lastname']",
+      "stability": "Strong",
+      "scrolled": true,
+      "pages": 62,
+      "seenOn": "https://www.federato.ai/"
+    },
+    {
+      "kind": "text field",
+      "words": [
+        "Company name*",
+        "company"
+      ],
+      "region": "footer",
+      "form": "a form",
+      "required": true,
+      "noValidate": true,
+      "xpath": "//input[@name='company']",
+      "stability": "Strong",
+      "scrolled": true,
+      "pages": 62,
+      "seenOn": "https://www.federato.ai/"
+    },
+    {
+      "kind": "button",
+      "words": [
+        "Sign Up"
+      ],
+      "region": "footer",
+      "form": "a form",
+      "noValidate": true,
+      "xpath": "//input[@value='Sign Up']",
+      "stability": "OK",
+      "scrolled": true,
+      "pages": 64,
+      "seenOn": "https://www.federato.ai/"
+    }
+  ]
+}

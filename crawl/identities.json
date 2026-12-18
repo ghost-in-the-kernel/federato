@@ -1,0 +1,305 @@
+{
+  "tool": "suite-builder",
+  "ledgerVersion": 1,
+  "entities": [
+    {
+      "id": "type:/",
+      "kind": "page-type",
+      "introducedAt": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd",
+      "cls": "HomePage",
+      "patterns": [
+        "/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd"
+      }
+    },
+    {
+      "id": "type:/privacy-policy",
+      "kind": "page-type",
+      "introducedAt": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd",
+      "cls": "PrivacyPolicyPage",
+      "patterns": [
+        "/privacy-policy"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd"
+      }
+    },
+    {
+      "id": "type:/library",
+      "kind": "page-type",
+      "introducedAt": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd",
+      "cls": "LibraryListPage",
+      "patterns": [
+        "/library"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd"
+      }
+    },
+    {
+      "id": "type:/*",
+      "kind": "page-type",
+      "introducedAt": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd",
+      "cls": "ItemPage",
+      "patterns": [
+        "/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd"
+      }
+    },
+    {
+      "id": "type:/london-market",
+      "kind": "page-type",
+      "introducedAt": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd",
+      "cls": "LondonMarketPage",
+      "patterns": [
+        "/london-market"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd"
+      }
+    },
+    {
+      "id": "type:/events",
+      "kind": "page-type",
+      "introducedAt": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd",
+      "cls": "EventsPage",
+      "patterns": [
+        "/events"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd"
+      }
+    },
+    {
+      "id": "type:/blog",
+      "kind": "page-type",
+      "introducedAt": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd",
+      "cls": "BlogPage",
+      "patterns": [
+        "/blog"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd"
+      }
+    },
+    {
+      "id": "type:/about",
+      "kind": "page-type",
+      "introducedAt": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd",
+      "cls": "AboutPage",
+      "patterns": [
+        "/about"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd"
+      }
+    },
+    {
+      "id": "type:/*#2",
+      "kind": "page-type",
+      "introducedAt": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd",
+      "cls": "Item2Page",
+      "patterns": [
+        "/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd"
+      }
+    },
+    {
+      "id": "type:/research",
+      "kind": "page-type",
+      "introducedAt": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd",
+      "cls": "ResearchPage",
+      "patterns": [
+        "/research"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd"
+      }
+    },
+    {
+      "id": "type:/terms-of-use",
+      "kind": "page-type",
+      "introducedAt": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd",
+      "cls": "TermsOfUsePage",
+      "patterns": [
+        "/terms-of-use"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd"
+      }
+    },
+    {
+      "id": "type:/icp/*",
+      "kind": "page-type",
+      "introducedAt": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd",
+      "cls": "IcpPage",
+      "patterns": [
+        "/icp/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd"
+      }
+    },
+    {
+      "id": "type:/platform/*",
+      "kind": "page-type",
+      "introducedAt": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd",
+      "cls": "PlatformPage",
+      "patterns": [
+        "/platform/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd"
+      }
+    },
+    {
+      "id": "type:/resources/*",
+      "kind": "page-type",
+      "introducedAt": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd",
+      "cls": "ResourcePage",
+      "patterns": [
+        "/resources/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd"
+      }
+    },
+    {
+      "id": "type:/articles/*",
+      "kind": "page-type",
+      "introducedAt": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd",
+      "cls": "ArticlePage",
+      "patterns": [
+        "/articles/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd"
+      }
+    },
+    {
+      "id": "type:/guide/*",
+      "kind": "page-type",
+      "introducedAt": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd",
+      "cls": "GuidePage",
+      "patterns": [
+        "/guide/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd"
+      }
+    },
+    {
+      "id": "type:/library/*/*",
+      "kind": "page-type",
+      "introducedAt": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd",
+      "cls": "LibraryPage",
+      "patterns": [
+        "/library/*/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd"
+      }
+    },
+    {
+      "id": "type:/library/post/*",
+      "kind": "page-type",
+      "introducedAt": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd",
+      "cls": "LibraryPostPage",
+      "patterns": [
+        "/library/post/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd"
+      }
+    },
+    {
+      "id": "type:/webinars/*",
+      "kind": "page-type",
+      "introducedAt": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd",
+      "cls": "WebinarPage",
+      "patterns": [
+        "/webinars/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd"
+      }
+    },
+    {
+      "id": "type:/security-standards",
+      "kind": "page-type",
+      "introducedAt": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd",
+      "cls": "SecurityStandardsPage",
+      "patterns": [
+        "/security-standards"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd"
+      }
+    },
+    {
+      "id": "type:/dwic",
+      "kind": "page-type",
+      "introducedAt": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd",
+      "cls": "DwicPage",
+      "patterns": [
+        "/dwic"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd"
+      }
+    },
+    {
+      "id": "type:/connected-claims-usa-2026",
+      "kind": "page-type",
+      "introducedAt": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd",
+      "cls": "ConnectedClaimsUsaPage",
+      "patterns": [
+        "/connected-claims-usa-2026"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd"
+      }
+    },
+    {
+      "id": "type:/london-markets-conference",
+      "kind": "page-type",
+      "introducedAt": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd",
+      "cls": "LondonMarketsConferencePage",
+      "patterns": [
+        "/london-markets-conference"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe0139d8a4ed83fec7ee9dfb64878339921190c4fc156ce6e5200b445c6855fd"
+      }
+    }
+  ]
+}
